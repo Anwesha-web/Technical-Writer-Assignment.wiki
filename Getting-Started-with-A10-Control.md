@@ -1,5 +1,3 @@
-# Getting Started with A10 Control
-
 ## Overview
 
 ### What is A10 Control?
